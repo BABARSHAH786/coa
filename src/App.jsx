@@ -13,8 +13,9 @@ const API_BASE = (
   import.meta.env.VITE_API_URL !== undefined
     ? import.meta.env.VITE_API_URL
     : import.meta.env.PROD
-    ? ''
-    : 'http://localhost:8000'
+      ? ''
+      : "https://coa-backend.vercel.app"
+  // 'http://localhost:8000' // comment ki hai deply k liye
 ).replace(/\/$/, '');
 
 const NAV_PAGES = [
@@ -318,8 +319,8 @@ function App() {
                 {apiStatus === 'online'
                   ? 'PDF Engine Ready'
                   : apiStatus === 'offline'
-                  ? 'Backend Offline'
-                  : 'Checking...'}
+                    ? 'Backend Offline'
+                    : 'Checking...'}
               </span>
             </div>
           </div>
