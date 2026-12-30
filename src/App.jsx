@@ -13,9 +13,8 @@ const API_BASE = (
   import.meta.env.VITE_API_URL !== undefined
     ? import.meta.env.VITE_API_URL
     : import.meta.env.PROD
-      ? ''
-      : "https://coa-backend.vercel.app"
-  // 'http://localhost:8000' // comment ki hai deply k liye
+      ? 'https://coa-backend.vercel.app'
+      : 'http://localhost:8000'
 ).replace(/\/$/, '');
 
 const NAV_PAGES = [
