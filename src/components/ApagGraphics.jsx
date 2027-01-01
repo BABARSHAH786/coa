@@ -62,9 +62,9 @@ export function ApagStampSvg({
         <image
           href="/signature.png"
           x="24"
-          y="9.2"
-          width="72"
-          height="79.8"
+          y="22"
+          width="124"
+          height="56"
           preserveAspectRatio="xMinYMax meet"
         />
       )}

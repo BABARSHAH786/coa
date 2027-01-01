@@ -19,7 +19,7 @@ const API_BASE = (
 
 const NAV_PAGES = [
   { id: 'cooking_oil', label: 'Cooking Oil', hash: '#cooking-oil' },
-  { id: 'butter_chips', label: 'Butter Chips', hash: '#butter-chips' },
+  { id: 'butter_chips', label: 'Smart Butter Chips', hash: '#butter-chips' },
 ];
 
 function getInitialPageFromHash() {
