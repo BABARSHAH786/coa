@@ -21,8 +21,7 @@ export function ApagStampSvg({
   size = 94,
   includeSignature = true,
 }) {
-  const cleaned = (companyName || 'Agro Processors & Atmospheric Gases').replace(/\s*Ltd\.?\s*$/i, '').trim();
-  const label = (cleaned || 'AGRO PROCESSORS & ATMOSPHERIC GASES').toUpperCase().slice(0, 38);
+  const label = (companyName || 'Agro Processors & Atmospheric Gases Ltd.').trim().toUpperCase().slice(0, 46);
   const pathId = 'apagStampArc';
 
   return (
@@ -35,13 +34,13 @@ export function ApagStampSvg({
       aria-label="Company QA stamp with blue signature"
     >
       <defs>
-        <path id={pathId} d="M 18,62 A 34,34 0 1,1 82,62" fill="none" />
+        <path id={pathId} d="M 24,75 A 36,36 0 1,1 76,75" fill="none" />
       </defs>
       <g opacity="0.88">
         <circle cx="50" cy="50" r="46" stroke="#1E3A8A" strokeWidth="2.1" fill="none" />
         <circle cx="50" cy="50" r="42.5" stroke="#1E3A8A" strokeWidth="1" fill="none" />
         <circle cx="50" cy="50" r="30.5" stroke="#1E3A8A" strokeWidth="1.2" fill="none" />
-        <text fill="#1E3A8A" fontSize="7.4" fontWeight="700" letterSpacing="0.55" fontFamily="Calibri, Arial, sans-serif">
+        <text fill="#1E3A8A" fontSize="5.7" fontWeight="700" letterSpacing="0.2" fontFamily="Calibri, Arial, sans-serif">
           <textPath href={`#${pathId}`} startOffset="50%" textAnchor="middle">
             {label}
           </textPath>
